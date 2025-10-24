@@ -3,7 +3,7 @@ const io = std.io;
 const mem = std.mem;
 const print = std.debug.print;
 const testing = std.testing;
-const unicode = std.unicode;
+
 const ArrayList = std.ArrayList;
 
 const html_entities = @import("html_entities");
